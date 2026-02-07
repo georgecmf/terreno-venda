@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terreno à Venda – Restinga | Porto Alegre</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>Terreno à Venda – Restinga</h1>
+        <p>Beco Cecílio Monza, 949 – Porto Alegre</p>
+    </header>
+
+    <section class="preco">
+        <h2>R$ 30.000</h2>
+        <p>Contrato de Compra e Venda / Cessão de Direitos de Posse</p>
+    </section>
+
+    <section class="galeria">
+        <h2>Fotos do Terreno</h2>
+
+        <div class="fotos">
+            <img src="imagens/Design-sem-nome-2-800x640.png" alt="Foto do terreno 1" onclick="abrirModal(this)">
+            <img src="img/foto2.jpg" alt="Foto do terreno 2" onclick="abrirModal(this)">
+            <img src="img/foto3.jpg" alt="Foto do terreno 3" onclick="abrirModal(this)">
+        </div>
+
+        <p class="obs">Clique nas fotos para ampliar</p>
+    </section>
+
+
+    <section class="descricao">
+        <h2>Descrição</h2>
+
+        <p>
+            Terreno localizado no bairro Restinga, em Porto Alegre, medindo
+            <strong>12 metros de frente por 30 metros de comprimento</strong>.
+        </p>
+
+        <p>
+            Imóvel com <strong>posse antiga</strong>, pertencente à mesma família há vários anos,
+            com <strong>IPTU em dia</strong> e infraestrutura básica na rua (água e luz).
+        </p>
+
+        <p>
+            A venda será realizada por meio de
+            <strong>Contrato de Compra e Venda / Cessão de Direitos de Posse</strong>,
+            modelo comum na região.
+        </p>
+
+        <p>
+            Venda direta, sem intermediários.
+        </p>
+    </section>
+
+    <section class="destaques">
+        <h2>Destaques</h2>
+        <ul>
+            <li>✔ Medidas: 12m x 30m</li>
+            <li>✔ Bairro Restinga – Porto Alegre</li>
+            <li>✔ Posse antiga</li>
+            <li>✔ IPTU em dia</li>
+            <li>✔ Ideal para moradia ou investimento</li>
+            <li>✔ Valor acessível</li>
+        </ul>
+    </section>
+
+    <section class="contato">
+        <a href="https://wa.me/5551984683470" target="_blank">
+            📲 Falar no WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        <p>Venda direta – sem intermediários</p>
+    </footer>
+
+    <div id="modal" class="modal" onclick="fecharModal()">
+        <span class="fechar">&times;</span>
+        <img class="modal-conteudo" id="imgModal">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
